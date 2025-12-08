@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome - Shino's Restaurant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="title-page">
+  <div class="title-container">
+    <h1>🍽️ Welcome to Shino's Restaurant</h1>
+    <button id="enterBtn" class="primary-btn">ENTER</button>
+  </div>
+
+  <script>
+    document.getElementById('enterBtn').addEventListener('click', () => {
+      const params = new URLSearchParams(window.location.search);
+      const table = params.get('table') || 'Unknown';
+      window.location.href = `menu.html?table=${table}`;
+    });
+  </script>
+</body>
+</html>

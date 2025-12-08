@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QR Redirect - Shino's Restaurant</title>
+  <script>
+    // Simulate QR redirect for testing (defaults to table 1)
+    window.onload = () => {
+      const params = new URLSearchParams(window.location.search);
+      const table = params.get("table") || "1"; 
+      window.location.href = `title.html?table=${table}`;
+    };
+  </script>
+</head>
+<body style="background:#121212;color:white;text-align:center;padding:50px;">
+  <h2>Redirecting to Shino's Restaurant...</h2>
+</body>
+</html>
